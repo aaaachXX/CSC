@@ -1,0 +1,2 @@
+ALTER TABLE public.registrations ADD COLUMN IF NOT EXISTS answers jsonb NOT NULL DEFAULT '{}'::jsonb;
+ALTER TABLE public.team_applications ADD COLUMN IF NOT EXISTS answers jsonb NOT NULL DEFAULT '{}'::jsonb;
